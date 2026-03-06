@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Rian-Gomess/Rian-Gomess** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focused on **Back-End Development**, passionate about building efficient systems and scalable APIs.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 Focused on **Java Back-End Development**
+- 📚 Currently studying **Software Architecture and Full-Stack Development**
+- 🔍 Interested in **APIs, Databases and Cloud Technologies**
+- 🌎 Goal: Work with **international tech companies**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+- **Languages:** Java, JavaScript  
+- **Backend:** Spring Boot, REST APIs  
+- **Frontend:** HTML, CSS, JavaScript  
+- **Database:** MySQL, PostgreSQL  
+- **Tools:** Git, GitHub, VS Code, IntelliJ
+
+## 📈 Currently Learning
+- Advanced **Java**
+- **Spring Boot**
+- **System Design**
+- **Full-Stack Development**
+
+## 📫 Contact
+- Instagram : @riandml
+- Email: riandmlgomes@gmail.com
